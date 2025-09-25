@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CellStart – ChronoNAD⁺</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      background: #001f3f;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(135deg, rgba(0,47,92,0.85), rgba(0,87,166,0.85));
+      background-size: cover;
+      background-position: center;
+      padding: 2rem;
+    }
+
+    .hero img.logo {
+      width: 180px;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin: 1rem 0;
+    }
+
+    .hero .product-illustration {
+      width: 280px;
+      margin-top: 2rem;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0); }
+    }
+
+    section {
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .advantage img,
+    .graphs img,
+    .flowchart img {
+      margin: 2rem auto;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 1.5rem;
+      width: 300px;
+      backdrop-filter: blur(8px);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card h3 {
+      margin: 1rem 0 0.5rem;
+      font-size: 1.25rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .hero .product-illustration {
+        width: 200px;
+      }
+      .cards {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  
+  <header class="hero">
+    <img src="Slide 4 Logo 1.png" alt="CellStart Logo" class="logo">
+    <h1>Fuel Your Cells with ChronoNAD⁺</h1>
+    <img src="Slide 4 Product.png" alt="ChronoNAD⁺ Product" class="product-illustration">
+  </header>
+
+  
+  <section class="advantage">
+    <h2>The 1.7× Advantage</h2>
+    <p>ChronoNAD⁺ combined with Resveratrol delivers superior cellular energy support.</p>
+    <img src="Slide 6 Infographic 2.png" alt="Bar Chart – NAD⁺ Advantage">
+  </section>
+
+  <!-- <section class="graphs">
+    <h2>Tracking Cellular Energy</h2>
+    <img src="Slide 7 Infographic 1.png" alt="Line Graph – NAD⁺ Decline with Age">
+  </section>  -->
+
+  
+  <section class="why-nad">
+    <h2>Why is NAD⁺ a Cellular Fuel?</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="Slide 8 Infographic 1.gif" alt="NAD⁺ Card 1">
+        <h3>Energy Transfer</h3>
+        <p>NAD⁺ plays a key role in converting nutrients into usable energy.</p>
+      </div>
+      <div class="card">
+        <img src="Slide 8 Infographic 2.gif" alt="NAD⁺ Card 2">
+        <h3>DNA Repair</h3>
+        <p>Supports repair mechanisms to maintain cellular integrity and vitality.</p>
+      </div>
+      <div class="card">
+        <img src="Slide 6 Infographic 2.png" alt="NAD⁺ Card 3">
+        <h3>Longevity</h3>
+        <p>Boosting NAD⁺ helps sustain healthy aging and mitochondrial function.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="flowchart">
+    <h2>How They Work Together</h2>
+    <img src="Slide 7 Infographic 1.png" alt="NAD⁺ + Resveratrol Flowchart">
+  </section>
+
+</body>
+</html>
